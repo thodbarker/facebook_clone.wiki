@@ -43,7 +43,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `object_id`       | integer   | not null, foreign key, indexed
-`user_id`         | string    | not null, foreign key
+`user_id`         | integer    | not null, foreign key
 
 ---
 ## `Comments`
