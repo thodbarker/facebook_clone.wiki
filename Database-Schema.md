@@ -6,7 +6,7 @@ column name     | data type | details
 `session_token`   | string    | not null, indexed, unique
 `name`            | string    | not null, indexed
 `password_digest` | string    | not null
-`profile_pic`     | string    | 
+`profile_photo`   | string    | 
 `cover_photo`     | string    | 
 `birthday`        | string    | 
 `gender`          | string    | 
