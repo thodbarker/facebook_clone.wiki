@@ -19,9 +19,9 @@
 ### `posts`
 
 `GET /api/posts` - returns posts filtered by what is visible to current user. Also returns all comments on post.  
-`POST /api/posts` - creates a post. 
-`PATCH /api/posts/:id` - edit a post. 
-`DELETE /api/posts/:id` - deletes a post. 
+`POST /api/posts` - creates a post.  
+`PATCH /api/posts/:id` - edit a post.   
+`DELETE /api/posts/:id` - deletes a post.  
 
 ### `comments` 
 `POST /api/:postId/comment` - creates a comment on specified post. 
