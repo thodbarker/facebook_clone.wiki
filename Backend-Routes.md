@@ -27,7 +27,7 @@
 `POST /api/:postId/comment` - creates a comment on specified post.  
 `DELETE /api/:postId/comment/:commentId` - deletes specified comment from specified post.   
 
-### 'friends'
+### `friends`
 
 `GET /api/:userId/friends` - returns all friends of the specified user.   
 `POST /api/:userId/friends` - adds specified friend (accepting friend request).  
