@@ -58,6 +58,14 @@ entities: {
       postId: 2
     }
   }
-}
+},
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    postForm: ["Post body cannot be blank"],
+  },
+  session: { currentUserId: 3 }
 }
 ```
