@@ -10,15 +10,19 @@ My components are:
 These routes will be defined in App. They will render all the components between the NavBar and Footer:
 
 `/`
-* Redirects to SessionForm or Index
+   * Redirects to SessionForm or Index
+
 `/login`
-* SessionForm
+   * SessionForm
+
 `/signup`
-* SessionForm
+   * SessionForm
+
 `/feed`
    * NewPost
    * PostIndex
       * Post
+
 `/users/:username`
    * Profile
    * NewPost
