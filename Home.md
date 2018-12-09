@@ -3,5 +3,5 @@
 [facebook Live - coming soon]()
 
 + [MVP list](mvp-list)
-+ [Schema](database-schema)
++ [Database Schema](database-schema)
 + [Sample State](sample-state)
