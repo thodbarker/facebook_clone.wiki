@@ -24,15 +24,15 @@
 `DELETE /api/posts/:id` - deletes a post.  
 
 ### `comments` 
-`POST /api/:postId/comment` - creates a comment on specified post. 
-`DELETE /api/:postId/comment/:commentId` - deletes specified comment from specified post. 
+`POST /api/:postId/comment` - creates a comment on specified post.  
+`DELETE /api/:postId/comment/:commentId` - deletes specified comment from specified post.   
 
 ### 'friends'
 
-`GET /api/:userId/friends` - returns all friends of the specified user. 
-`POST /api/:userId/friends` - adds specified friend (accepting friend request). 
+`GET /api/:userId/friends` - returns all friends of the specified user.   
+`POST /api/:userId/friends` - adds specified friend (accepting friend request).  
 
 ### `friend requests`
 
-`GET /api/friendrequests` - returns all friend requests sent to the current user. 
-`POST /api/:userId/friendrequest` - sending friend request to specified user. 
+`GET /api/friendrequests` - returns all friend requests sent to the current user.   
+`POST /api/:userId/friendrequest` - sending friend request to specified user.   
