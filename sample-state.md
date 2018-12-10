@@ -50,13 +50,6 @@
         posterId: 3,
         posteeId: 7
       }
-    },
-    postLikes: {
-    	1: {
-        id: 1,
-        userId: 5,
-        postId: 2
-      }
     }
   },
   ui: {
