@@ -8,7 +8,7 @@ column name     | data type | details
 `password_digest` | string    | not null
 `profile_photo`   | string    | 
 `cover_photo`     | string    | 
-`birthday`        | string    | 
+`birthday`        | date      | 
 `gender`          | string    | 
 
 ---
