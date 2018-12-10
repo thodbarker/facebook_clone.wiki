@@ -35,4 +35,8 @@
 ### `friend requests`
 
 `GET /api/friendrequests` - returns all friend requests sent to the current user.   
-`POST /api/:userId/friendrequest` - sending friend request to specified user.   
+`POST /api/:userId/friendrequest` - sending friend request to specified user.  
+
+### `likes` 
+
+`POST /api/:postId/like` - Adds a like to the specified post.
