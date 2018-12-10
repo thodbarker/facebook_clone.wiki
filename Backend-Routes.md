@@ -24,8 +24,8 @@
 `DELETE /api/posts/:id` - deletes a post.  
 
 ### `comments` 
-`POST /api/:postId/comment` - creates a comment on specified post.  
-`DELETE /api/:postId/comment/:commentId` - deletes specified comment from specified post.   
+`POST /api/:id/comment` - creates a comment on specified element (post/picture/comment).  
+`DELETE /api/:id/comment/:commentId` - deletes specified comment from specified element.   
 
 ### `friends`
 
