@@ -4,7 +4,7 @@ This is a clone of facebook which will allow users to make profiles, send and re
 
 ## 1. Hosting on Heroku
 
-## 2. Account creation and sign in
+## 2. Account creation and sign in 
 * Users will be able to create an account or sign in to an existing one 
 * Users will be able to log out
 * Users can use a demo login 
