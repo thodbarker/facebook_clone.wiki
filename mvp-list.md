@@ -9,6 +9,9 @@ This is a clone of facebook which will allow users to make profiles, send and re
 * Users will be able to log out
 * Users can use a demo login 
 * Users can't see anything except splash page without signing in 
+
+## put profile mvp here
+
 ## 3. Friending (12/14/18, 2 days)
 * Users can send and receive friend requests 
 * Users can accept or deny friend requests 
@@ -20,9 +23,10 @@ This is a clone of facebook which will allow users to make profiles, send and re
 * Comments on comments
 ## 5. News Feed (12/18/18)
 * Users can view a chronologically ordered (newest first) index of all their friends posts. This page will have infinite scrolling.
+
 * Users can post to their own page via the newsfeed
 
-## 6. Likes (12/19/18)
+## 6. Bonus: Likes (12/19/18)
 * Users can like any photo, post, or comment.
 
 ## 7. Styling enhancements/cleanup and readme (12/21/18)
