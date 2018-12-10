@@ -51,7 +51,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `post_id`         | integer   | not null, foreign key, indexed
-`parent_comment_id| integer   | foreign key
+`parent_comment_id`| integer   | foreign key
 `body`            | string    | not null
 
 
