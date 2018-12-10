@@ -23,7 +23,7 @@ These routes will be defined in App. They will render all the components between
    * PostIndex
       * Post
 
-`/users/:username`
+`/users/:id`
    * Profile
    * NewPost
    * PostIndex
