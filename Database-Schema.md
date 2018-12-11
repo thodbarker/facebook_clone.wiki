@@ -14,6 +14,9 @@ column name     | data type | details
 `relationship_status`| string | 
 `location`        | string    |
 
+* Index on `email, unique: true`
+* Index on `session_token, unique: true`
+
 ---
 
 ## `Friend Requests - Joins`
@@ -22,6 +25,8 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `requestee_id`    | integer   | not null, foreign key, indexed
 `requester_id`    | integer   | not null, foreign key, indexed
+
+* requestee and requester are the receiver and sender (`users`) of the request
 
 ---
 ## `Friendships - Joins`
@@ -40,6 +45,8 @@ column name     | data type | details
 `postee_id`       | integer   | not null, foreign key, indexed
 `body`            | string    | not null
 
+* poster and postee are the `user` who posts and the `user` who's wall is posted on.  
+
 ---
 ## `Comments`
 column name     | data type | details
@@ -48,6 +55,8 @@ column name     | data type | details
 `post_id`         | integer   | not null, foreign key, indexed
 `parent_comment_id`| integer   | foreign key
 `body`            | string    | not null
+
+* `parent_comment_id` will allow you to `comment` on a `comment`
 
 ---
 
@@ -59,3 +68,5 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `object_id`       | integer   | not null, foreign key, indexed
 `user_id`         | integer    | not null, foreign key
+
+* `object_id` is a polymorphic association which can point to a `post` or a `comment`
