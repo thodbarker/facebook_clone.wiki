@@ -10,26 +10,30 @@ This is a clone of facebook which will allow users to make profiles, send and re
 * Users can use a demo login 
 * Users can't see anything except splash page without signing in 
 
-## put profile mvp here
+## 3. Profile (12/14/18, 2 days)
+* Each user will have a profile page
+* Users can post to their own profile page, or their friends profile pages 
+* Profile pages will display data about the user (profile/cover images, friends, posts)
 
-## 3. Friending (12/14/18, 2 days)
+## 3. Friending (12/17/18, weekend)
 * Users can send and receive friend requests 
 * Users can accept or deny friend requests 
-* Accepted friend requests create a new friendship 
-## 4. Comments/posting on each others’ walls (12/17/18, weekend)
+* Accepted friend requests create a new friendship   
+
+## 4. Comments/posting on each others’ walls (12/18/18)
 * Users have viewing and posting access to their friends pages (or their own)
 * Users can comment on any post they can view 
 * Users can post images or text posts 
-* Comments on comments
-## 5. News Feed (12/18/18)
-* Users can view a chronologically ordered (newest first) index of all their friends posts. This page will have infinite scrolling.
+* Comments on comments  
 
+## 5. News Feed (12/20/18)
+* Users can view a chronologically ordered (newest first) index of all their friends posts. This page will have infinite scrolling.
 * Users can post to their own page via the newsfeed
 
-## 6. Bonus: Likes (12/19/18)
-* Users can like any photo, post, or comment.
+## 6. Styling enhancements/cleanup and readme (12/21/18)
 
-## 7. Styling enhancements/cleanup and readme (12/21/18)
+## 7. Bonus: Likes
+* Users can like any photo, post, or comment.
 
 ## 8. Bonus: Notifications (Tommy Pickles commented on your wall)
 * Users can be notified of people taking actions that affect that users profile (commenting, liking, posting, friend requests)
