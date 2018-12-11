@@ -26,7 +26,8 @@ column name     | data type | details
 `requestee_id`    | integer   | not null, foreign key, indexed
 `requester_id`    | integer   | not null, foreign key, indexed
 
-* requestee and requester are the receiver and sender (`users`) of the request
+* requestee is the `user` who is requested to be friends  
+* requester is the `user` who is requesting  
 * foreign keys point to the `users` table
 
 ---
