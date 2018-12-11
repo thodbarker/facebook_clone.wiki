@@ -27,6 +27,7 @@ column name     | data type | details
 `requester_id`    | integer   | not null, foreign key, indexed
 
 * requestee and requester are the receiver and sender (`users`) of the request
+* foreign keys point to the `users` table
 
 ---
 ## `Friendships - Joins`
@@ -35,6 +36,8 @@ column name     | data type | details
 `id`             | integer   | not null, primary key
 `user_one_id`    | integer   | not null, foreign key, indexed
 `user_two_id`    | integer   | not null, foreign key, indexed
+
+* foreign keys point to the `users` table
 
 ---
 ## `Posts`
@@ -45,7 +48,8 @@ column name     | data type | details
 `postee_id`       | integer   | not null, foreign key, indexed
 `body`            | string    | not null
 
-* poster and postee are the `user` who posts and the `user` whose wall is posted on.  
+* poster and postee are the `user` who posts and the `user` whose wall is posted on  
+* foreign keys point to the `users` table
 
 ---
 ## `Comments`
@@ -53,10 +57,11 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `post_id`         | integer   | not null, foreign key, indexed
-`parent_comment_id`| integer   | foreign key
+`parent_comment_id`| integer  | foreign key
 `body`            | string    | not null
 
-* `parent_comment_id` will allow you to `comment` on a `comment`
+* `parent_comment_id` will allow you to `comment` on a `comment`. It points to another row in the `comments` table   
+* `post_id` points to the `posts` table
 
 ---
 
@@ -70,3 +75,4 @@ column name     | data type | details
 `user_id`         | integer    | not null, foreign key
 
 * `object_id` is a polymorphic association which can point to a `post` or a `comment`
+* `user_id` points to the `users` table
