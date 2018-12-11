@@ -51,7 +51,7 @@ column name     | data type | details
 
 ---
 
-### Bonus
+# Bonus
 --- 
 ## `Likes`
 column name     | data type | details
