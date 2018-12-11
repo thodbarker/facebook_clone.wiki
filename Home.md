@@ -2,9 +2,9 @@
 
 [facebook-clone - coming soon]()
 
-Welcome to my wiki page for my facebook clone! This is my first full stack project for app Academy. 
+Welcome to my wiki page for my facebook clone! This is my first full stack project for App Academy. 
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
