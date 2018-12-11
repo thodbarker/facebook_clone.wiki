@@ -1,4 +1,4 @@
-My components are:
+### My main components are:
 
 * `Root`
     * `App`
@@ -7,12 +7,14 @@ My components are:
        * Messaging always appears to the right
        * `Footer`
 
-These routes will be defined in App. They will render all the components between the NavBar and Footer:
+### These routes will be defined in App. They will render all the components between the NavBar and Footer:
 
 `/`
    * Redirects to SessionForm or Index
 
 If a user is signed in, `/` will redirect them to the `newsfeed` page. Otherwise it will redirect them to the `/login` page.
+
+---
 
 `/loggedOut`
    * `CreateUserForm` will create a new user (ie. signup)
@@ -20,12 +22,16 @@ If a user is signed in, `/` will redirect them to the `newsfeed` page. Otherwise
 
 The logged out page will render two components, a login for existing users, and a sign up for new users.
 
+---
+
 `/newsfeed`
    * `NewPost`
    * `PostIndex`
       * `Post`
 
 The `newsfeed` will have a component at the top allowing users to post. These posts will display on the newsfeed but will also be added to the users `Profile` page. Under the `NewPost` form there will be an index displaying all the posts. Each of those will be a `post` component.
+
+---
 
 `/users/:id`
    * `Profile`
