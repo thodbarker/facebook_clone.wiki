@@ -15,7 +15,9 @@ column name     | data type | details
 `location`        | string    |
 
 * Index on `email, unique: true`
-* Index on `session_token, unique: true`
+* Index on `session_token, unique: true`   
+* Index on `name`
+
 
 ---
 
