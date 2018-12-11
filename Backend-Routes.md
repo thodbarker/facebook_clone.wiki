@@ -18,8 +18,8 @@
 
 ### `posts`
 
-`GET /api/posts` - returns posts filtered by what is visible to current user. Also returns all comments on post.
-`POST /api/posts` - creates a post.  
+`GET /api/posts` - returns posts filtered by what is visible to current user. Also returns all comments on post.  
+`POST /api/posts` - creates a post.   
 `PATCH /api/posts/:id` - edit a post.   
 `DELETE /api/posts/:id` - deletes a post.  
 
