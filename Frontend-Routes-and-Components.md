@@ -12,19 +12,25 @@ These routes will be defined in App. They will render all the components between
 `/`
    * Redirects to SessionForm or Index
 
-`/login`
-   * SessionForm
+If a user is signed in, `/` will redirect them to the `newsfeed` page. Otherwise it will redirect them to the `/login` page.
 
-`/signup`
-   * SessionForm
+`/loggedOut`
+   * `CreateUserForm` will create a new user (ie. signup)
+   * `LoginUserForm` will log in a user (sign in)
 
-`/feed`
-   * NewPost
-   * PostIndex
-      * Post
+The logged out page will render two components, a login for existing users, and a sign up for new users.
+
+`/newsfeed`
+   * `NewPost`
+   * `PostIndex`
+      * `Post`
+
+The `newsfeed` will have a component at the top allowing users to post. These posts will display on the newsfeed but will also be added to the users `Profile` page. Under the `NewPost` form there will be an index displaying all the posts. Each of those will be a `post` component.
 
 `/users/:id`
-   * Profile
-   * NewPost
-   * PostIndex
-      * Post
+   * `Profile`
+   * `NewPost`
+   * `PostIndex`
+      * `Post`
+
+The `/users/:id` page will be an individual users profile page. It will render a `Profile` component which will hold data about the user. It will also render the `NewPost` component and a `PostIndex` of posts from that specific user. 
