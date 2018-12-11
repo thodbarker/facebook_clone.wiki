@@ -12,7 +12,7 @@
 `/`
    * Redirects to SessionForm or Index
 
-If a user is signed in, `/` will redirect them to the `newsfeed` page. Otherwise it will redirect them to the `/login` page.
+If a user is signed in, `/` will redirect them to the `newsfeed` page. Otherwise it will redirect them to the `/loggedOut` page.
 
 ---
 
