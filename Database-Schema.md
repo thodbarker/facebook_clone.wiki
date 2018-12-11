@@ -45,7 +45,7 @@ column name     | data type | details
 `postee_id`       | integer   | not null, foreign key, indexed
 `body`            | string    | not null
 
-* poster and postee are the `user` who posts and the `user` who's wall is posted on.  
+* poster and postee are the `user` who posts and the `user` whose wall is posted on.  
 
 ---
 ## `Comments`
