@@ -49,8 +49,9 @@ column name     | data type | details
 `postee_id`       | integer   | not null, foreign key, indexed
 `body`            | string    | not null
 
-* poster and postee are the `user` who posts and the `user` whose wall is posted on  
-* foreign keys point to the `users` table
+* poster is the `user` who is posting  
+* postee is the `user` who has the post put on their wall  
+* foreign keys point to the `users` table  
 
 ---
 ## `Comments`
