@@ -7,7 +7,7 @@
        * Messaging always appears to the right
        * `Footer`
 
-### These routes will be defined in App. They will render all the components between the NavBar and Footer:
+### The following routes will be defined in App. They will render all the components between the NavBar and Footer:
 
 `/`
    * Redirects to SessionForm or Index
