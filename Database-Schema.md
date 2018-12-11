@@ -10,6 +10,9 @@ column name     | data type | details
 `cover_photo`     | string    | 
 `birthday`        | date      | 
 `gender`          | string    | 
+`job`             | string    | 
+`relationship_status`| string | 
+`location`        | string    |
 
 ---
 
@@ -37,14 +40,6 @@ column name     | data type | details
 `postee_id`       | integer   | not null, foreign key, indexed
 `body`            | string    | not null
 
---- 
-## `Likes`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id`              | integer   | not null, primary key
-`object_id`       | integer   | not null, foreign key, indexed
-`user_id`         | integer    | not null, foreign key
-
 ---
 ## `Comments`
 column name     | data type | details
@@ -54,5 +49,13 @@ column name     | data type | details
 `parent_comment_id`| integer   | foreign key
 `body`            | string    | not null
 
-
 ---
+
+### Bonus
+--- 
+## `Likes`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`object_id`       | integer   | not null, foreign key, indexed
+`user_id`         | integer    | not null, foreign key
