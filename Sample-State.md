@@ -56,7 +56,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["User with that username/password does not exist"],
+    user: [Invalid username/password],
     postForm: ["Post body cannot be blank"],
   },
   session: { currentUserId: 3 }
