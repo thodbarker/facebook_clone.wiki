@@ -12,7 +12,6 @@ This is a clone of facebook which will allow users to make profiles, send and re
 
 ## 3. Profile (12/14/18, 2 days)
 * Each user will have a profile page
-* Users can post to their own profile page, or their friends profile pages 
 * Profile pages will display data about the user (profile/cover images, friends, posts)
 * Adequate styling
 * Smooth, bug-free navigation
