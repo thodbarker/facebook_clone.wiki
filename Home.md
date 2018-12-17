@@ -1,6 +1,6 @@
 # Facebook Clone Design Documents
 
-[facebook-clone - coming soon]()
+[facebook-clone - still under construction](https://face-network.herokuapp.com/#/)
 
 Welcome to my wiki page for my facebook clone! This is my first full stack project for App Academy. 
 
