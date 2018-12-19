@@ -35,7 +35,7 @@ This is a clone of facebook which will allow users to make profiles, send and re
 * Adequate and appropriate seeds to demonstrate the feature
 
 ## 6. News Feed (12/20/18)
-* Users can view a chronologically ordered (newest first) index of all their friends posts. This page will have infinite scrolling.
+* Users can view a chronologically ordered (newest first) index of all their friends posts.
 * Users can post to their own page via the newsfeed
 * Adequate styling
 * Smooth, bug-free navigation
